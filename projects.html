@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Arlin Nurliani</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/personal.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<!-- Header Projects -->
+<div class="projects-header">
+    <h1>My Projects</h1>
+    <p>Kumpulan sertifikat & project saya</p>
+</div>
+
+<div class="projects-container">
+    <!-- Project Artikel Sunda -->
+    <div class="projects-card">
+        <div class="card-badge">Project</div>
+        <h2>Project Artikel Sunda</h2>
+        <div class="projects-image">
+            <img src="images/kpadat.jpg" alt="Artikel Kp. Adat Ciptagelar">
+        </div>
+        <p>Artikel Kampung Adat Ciptagelar Sukabumi"</p>
+        <a href="project-sunda/tefasunda.html" class="btn-project">Baca Artikel</a>
+    </div>
+
+    <!-- Project Artikel Sejarah -->
+    <div class="projects-card">
+        <div class="card-badge">Project</div>
+        <h2>Project Artikel Sejarah</h2>
+        <div class="projects-image">
+            <img src="images/revo.jpg" alt="Revolusi-industri">
+        </div>
+        <p>Kalkulator Sederhana"</p>
+        <a href="project-sejarah/home.html" class="btn-project">Baca Artikel</a>
+    </div>
+
+    <!-- Project Kalkulator -->
+    <div class="projects-card">
+        <div class="card-badge">Project</div>
+        <h2>Project Kalkulator</h2>
+        <div class="projects-image">
+            <img src="images/kalku.jpg" alt="Kalkulator">
+        </div>
+        <p>Kalkulator Sederhana"</p>
+        <a href="project-kal/kalsederhana.html" class="btn-project">Buka Kalkulator</a>
+    </div>
+
+    <!-- Project UI -->
+    <div class="projects-card">
+        <div class="card-badge">Project</div>
+        <h2>Project UI</h2>
+        <div class="projects-image">
+            <img src="images/ui-jco.png" alt="Figma">
+        </div>
+        <p>Figma UI Aplikasi JCO</p>
+        <a href="https://www.figma.com/design/HMQ2OhW0X8HkLgNbGUKiRh/ui-ux?node-id=0-1&t=qERi1afhhTOORHqd-1" class="btn-project">Buka Figma</a>
+    </div>
+    
+</div>
+
+<div id="footer"></div>
+
+<script>
+    fetch("components/navbar.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("navbar").innerHTML = data;
+        }).catch(() => {});
+
+    fetch("components/footer.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("footer").innerHTML = data;
+        });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

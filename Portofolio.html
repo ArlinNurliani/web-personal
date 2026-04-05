@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Arlin Nurliani</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/personal.css">
+</head>
+<body>
+
+<div id="navbar"></div>
+
+<!-- Header Portofolio -->
+<div class="portofolio-header">
+    <h1>My Sertifikat</h1>
+    <p>Kumpulan sertifikat saya</p>
+</div>
+
+<div class="portofolio-container">
+    
+    <!-- Sertifikat K3 -->
+    <div class="portofolio-card">
+        <div class="card-badge">Sertifikat</div>
+        <h2>Sertifikat K3</h2>
+        <div class="portofolio-image">
+            <img src="images/Sertifikat E-.png" alt="Sertifikat K3">
+        </div>
+        <p>Sertifikat Keselamatan dan Kesehatan Kerja (K3)</p>
+    </div>
+
+    <!-- Sertifikat Dicoding -->
+    <div class="portofolio-card">
+        <div class="card-badge">Sertifikat</div>
+        <h2>Sertifikat Dicoding</h2>
+        <div class="portofolio-image">
+            <img src="images/sertifikat-dicoding.png" alt="Sertifikat Dicoding">
+        </div>
+        <p>Sertifikat kelulusan dari platform Dicoding</p>
+    </div>
+
+     <!-- Sertifikat Dicoding -->
+    <div class="portofolio-card">
+        <div class="card-badge">Sertifikat</div>
+        <h2>Sertifikat Dicoding</h2>
+        <div class="portofolio-image">
+            <img src="images/sertif-finanliteracy.png" alt="Sertifikat Dicoding">
+        </div>
+        <p>Sertifikat kelulusan dari platform Dicoding</p>
+    </div>
+
+</div>
+
+<div id="footer"></div>
+
+<script>
+    fetch("components/navbar.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("navbar").innerHTML = data;
+        }).catch(() => {});
+
+    fetch("components/footer.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("footer").innerHTML = data;
+        });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
